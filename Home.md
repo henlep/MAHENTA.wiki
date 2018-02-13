@@ -12,7 +12,7 @@ Idee:  Oksjoni, netipoe tegemine, kus kasutaja saab tooteid lisada ja eemaldada 
 * Teenusepakkuja vaated mock-up’dena
 * Teenusepakkuja näeb teenuseotsijate poolt jäetud kuulutusi/tooteid
 * Teenusepakkuja saab lisada toote/kuulutuse
-
+fdf
 
 
 # 2. Iteratsioon: Veebilehe tegemine, backend ja frontend.
