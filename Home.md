@@ -23,7 +23,8 @@ Andmebaas: MySQL
 * Veebilehe esialgse UI loomine kliendile
 * Tootekataloogide loomine veebilehe esiküljele.
 * Piletite lisamine
-Kasutaja autentimine
+
+*Kasutaja autentimine
 * 1. Registeerimise lehekülje loomine(sisestusväljad)
 * 2. Autentimine(veasõnumid)
 * 3. Sisselogimislehekülje loomine
