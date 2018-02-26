@@ -21,9 +21,6 @@ Probleemne koht on ikka, kuidas saada infot vabade istekohtade ja seanssiaegade 
 Üks variant on siis ise andmebaasi kirjutada, kui midagi muud üle ei jää.
 
 lean põhimõtted: 
-1. respect people - Inimeste ära kuulamine, nende ideede vastuvõtmine, arutlemine ja ühiselt leida sobiv lahendus, mis sobib ja milles kõik aru saavad. Lisaks veel usaldada inimesi neile antud ülesannetes.
-2.
-
 1. Elimineeri jäätmed:
 Ntks. Osaliselt tehtud töö tegemine, ootamine, defectid, liigsed protsessid,. 
 Tarkvara arenduses: Vale toote loomine, liigselt keeruliste süsteemide loomine, ootamine või multitasking, ebaeffektiivne kommunikatsioon, stress. 
@@ -37,3 +34,8 @@ Kvaliteet on oluline jäätmete vältimiseks. Kvaliteet tuleb koodi ehitada algu
 
 3. loo teadmisi
 Tarkvara loomises on teadmised väga olulised. Keerulise koodi juures võib tekkida olukord, kus ainult 1 arendaja on võimeline kirjutama koodi ning see mõjub tootlikkusele väga kehvasti. Sellise olukorra vältimiseks on vaja alati saada uusi teadmisi. Mida teadlikumad on meeskonna liikmed, seda produktiivsem on meeskond tervikuna. Meeskonna teadlikusele mõjub hästi paarisprogrammeerimine, seetõttu et kõige enam õpib koodi kirjutades ning kahekesi kirjutades õpivad kaks korraga. Ka koodi ülevaatamine tuleb kasuks. Teadmisi aitab kasvatada ka dokumentatsioon ning läbinisti kommenteeritud kood. 
+
+4. Austa inimesi - Inimeste ära kuulamine, nende ideede vastuvõtmine, arutlemine ja ühiselt leida sobiv lahendus, mis sobib ja milles kõik aru saavad. Lisaks veel usaldada inimesi neile antud ülesannetes.
+
+5.Kiirus - Kiiruse tagamiseks on vaja õigeid inimesi, hoida asju lihtsana, töötada tiimina, mitte teha üleliigset, teha tööd korralikult ehk kõik eelmised punktid kokku.
+Mida varem saab toote valmis ja turule, seda varem saab toodet testida realsete kasutajate peal.
