@@ -34,3 +34,6 @@ Paarisprogrammeerimise eelis on see et ühele taskile pannakse kaks pead. Seelä
 TTD väldib kvaliteediprobleeme kirjutades enne testid ning seejärel alles kood. Kui arendaja teab kuidas koodi testitakse siis on suurem tõenäosus, et ta suudab koodis katta kõik stsenaariumid.
 Kvaliteedi tagamiseks on oluline ka pidev tagasiside. Väikesed arenduse sammud võimaldavad pidevat tagasisidet  kliendi ja arendajate vahel, luues kindluse, et toodetakse õiget toodet.
 Kvaliteet on oluline jäätmete vältimiseks. Kvaliteet tuleb koodi ehitada algusest peale ning lõpuni välja. 
+
+3. loo teadmisi
+Tarkvara loomises on teadmised väga olulised. Keerulise koodi juures võib tekkida olukord, kus ainult 1 arendaja on võimeline kirjutama koodi ning see mõjub tootlikkusele väga kehvasti. Sellise olukorra vältimiseks on vaja alati saada uusi teadmisi. Mida teadlikumad on meeskonna liikmed, seda produktiivsem on meeskond tervikuna. Meeskonna teadlikusele mõjub hästi paarisprogrammeerimine, seetõttu et kõige enam õpib koodi kirjutades ning kahekesi kirjutades õpivad kaks korraga. Ka koodi ülevaatamine tuleb kasuks. Teadmisi aitab kasvatada ka dokumentatsioon ning läbinisti kommenteeritud kood. 
