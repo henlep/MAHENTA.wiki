@@ -21,7 +21,7 @@ Probleemne koht on ikka, kuidas saada infot vabade istekohtade ja seanssiaegade 
 Üks variant on siis ise andmebaasi kirjutada, kui midagi muud üle ei jää.
 
 lean põhimõtted: 
-1. respect people
+1. respect people - Inimeste ära kuulamine, nende ideede vastuvõtmine, arutlemine ja ühiselt leida sobiv lahendus, mis sobib ja milles kõik aru saavad. Lisaks veel usaldada inimesi neile antud ülesannetes.
 2.
 
 1. Elimineeri jäätmed:
