@@ -23,3 +23,14 @@ Probleemne koht on ikka, kuidas saada infot vabade istekohtade ja seanssiaegade 
 lean põhimõtted: 
 1. respect people
 2.
+
+1. Elimineeri jäätmed:
+Ntks. Osaliselt tehtud töö tegemine, ootamine, defectid, liigsed protsessid,. 
+Tarkvara arenduses: Vale toote loomine, liigselt keeruliste süsteemide loomine, ootamine või multitasking, ebaeffektiivne kommunikatsioon, stress. 
+Jäätmete elimineerimise juures on kõige olulisem need ära tunda. Kui tulemus on võimalik saavutada ilma mingi tegevuseta, siis see tegevus on kuulub jäätmete hulka. Sammuti osaliselt tehtud kood, mis jäetakse pooleli. Töötaja vahetamine Taskide vahel sammuti. 
+2. Ehita kvaliteet sisse
+Kvaliteedi saavutamiseks kasutatakse erinevaid protsesse, ntks paarisprogrammeerimine ja TTD.
+Paarisprogrammeerimise eelis on see et ühele taskile pannakse kaks pead. Seeläbi saadakse parem produktiivsus ja kvaliteet. Üksteise lahendusi arutades leitakse parim. Lisaks töötades koos märgatakse üksteise vigu koodis.
+TTD väldib kvaliteediprobleeme kirjutades enne testid ning seejärel alles kood. Kui arendaja teab kuidas koodi testitakse siis on suurem tõenäosus, et ta suudab koodis katta kõik stsenaariumid.
+Kvaliteedi tagamiseks on oluline ka pidev tagasiside. Väikesed arenduse sammud võimaldavad pidevat tagasisidet  kliendi ja arendajate vahel, luues kindluse, et toodetakse õiget toodet.
+Kvaliteet on oluline jäätmete vältimiseks. Kvaliteet tuleb koodi ehitada algusest peale ning lõpuni välja. 
