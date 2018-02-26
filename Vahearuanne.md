@@ -19,3 +19,7 @@ Hetkel oleme tööd teinud neljapäeviti raamatukogus paarisprogrammerides. Olem
 Kõik on oma osa ära teinud ja tagasilööke pole olnud. 
 Probleemne koht on ikka, kuidas saada infot vabade istekohtade ja seanssiaegade kohta, otse erinevatelt kinodelt.
 Üks variant on siis ise andmebaasi kirjutada, kui midagi muud üle ei jää.
+
+lean põhimõtted: 
+1. respect people
+2.
