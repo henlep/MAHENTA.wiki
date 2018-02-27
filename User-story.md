@@ -1,17 +1,13 @@
 * Kasutaja User story
-
-Klient soovib valida endale sobivat linna/asulat, kus saab vaadata antud asula/linna filmi-
-seansse, lisa võimalusena saab valikut otsingut täpsustada kinode kaupa. Klient valib sobiva
-kuupäeva, kellaaja seanssiks, mis temale sobib. Klient valib sobiva(d) istekoha. Klient 
-registreerib olemasolul antud kino kasutaja andmed, et saada soodustust. Klient kinnitab tehingu 
-ja saab pileti ning tsekki ostust.
+Kliendina saan valida sobiva linna/asula, et tutvuda kinodega.
+Kliendina saan valida erinevate kinode vahel, et leida omale sobiv kino.
+Kliendina saan valida seanssi toimumiskuupäeva, et kitsendada valikut.
+Kliendina saan valida sobiva seanssi, et broneerida pilet.
+Kliendina saan valida sobiva istekoha.
 
 * Teenuspakkuja User story
 
-Teenuspakkuja pakub enda lehel kõik hetkel kinodes näidatavaid filme koos treilerite,
-kirjelduste, hindade, istekohtade, toimumisaegadega. 
+Teenuspakkujana saan kuvada filmide seansse, et saaks ülevaate seanssidest.
+Teenuspakkujana saan kuvada filmi treilereid, kirjeldusi, et saaks tutvuda filmiga.
+Teenuspakkujana saan kuvada vabu istekohti, et kasutaja saaks ülevaate vabadest istekohtadest.
 
-* Kino user story
-
-Kino pakub teenuspakkujale infot toimuvates filmidest, tulekul filmidest, seanssitoimumisaegadest,
-pileti maksumustest, vabadest ja hõivatud istekohtadest.
