@@ -8,7 +8,7 @@ Meie koodis on hetkel ainult 2 Rest endpointi, mille poole URLiga pöörduda.
 * Filmi nime ja kinode järgi sorteerimine ja filtreerimine on realiseeritud Front-endis.
 Eelpool kirjeldatud kuupäeva formaat on ainuke, mida aktsepteeritakse. Vastasel juhul antakse tuleb statuse kood 400 (bad Request), type mismatch errori tõttu (pilt allpool).
 
-* SQL injection. Sarnaselt valele kuupäeva formaadile pole võimalik sinna date asemele või lõppu lisada sql lauseid. Antakse kohe type mismatch error, sest JPA loeb sisestatud teksti ühe parameetrina ning stringist pole võimalik kuupäeva luua. (Pildid allpool)
+* SQL injection. Sarnaselt valele kuupäeva formaadile pole võimalik sinna date asemele või lõppu lisada sql lauseid. Antakse kohe type mismatch error, sest JPA loeb sisestatud teksti ühe parameetrina ning stringist pole võimalik kuupäeva luua, mida on näha ka errori kirjeldusest (Pildid allpool)
 
 
 
