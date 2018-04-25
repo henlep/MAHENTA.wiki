@@ -6,3 +6,4 @@ Meie koodis on hetkel ainult 2 Rest endpointi, mille poole URLiga pöörduda.
 
 Korrektsed pärgingud:
  ![Correct Cinemas](https://pasteboard.co/HifZcJf.jpg) 
+![](https://imgur.com/a/h7Wg2X5)
