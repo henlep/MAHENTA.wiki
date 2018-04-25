@@ -4,4 +4,4 @@ Meie koodis on hetkel ainult 2 Rest endpointi, mille poole URLiga pöörduda.
 
 Korrektsed pärgingud:
  ![Correct Cinemas](https://imgur.com/a/3ytFuBo)
-<blockquote class="imgur-embed-pub" lang="en" data-id="onRLibF"><a href="//imgur.com/onRLibF"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>>
+<blockquote class="imgur-embed-pub" lang="en" data-id="onRLibF"><a href="//imgur.com/onRLibF"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
