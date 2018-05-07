@@ -1,0 +1,2 @@
+![uus](https://user-images.githubusercontent.com/31853370/39719451-e6dea328-5241-11e8-8c8e-8e7782ca2dfa.png)
+![vana1](https://user-images.githubusercontent.com/31853370/39719452-e6fe21ee-5241-11e8-93fb-ed31c8440b9f.png)
